@@ -1,15 +1,19 @@
 <resources>
-    <string name="app_name">InClassExamples_W20</string>
-    <string name="hello"> Hello world</string>
-    <string name="checkbox"> This is checkbox</string>
-    <string name="hint"> This hint disappears </string>
-    <string name="switchItUp">This is a switch</string>
-    <string name="radio"> Radio Button</string>
-    <string name="item1">1</string>
-    <string name="item2">2</string>
-    <string name="item3">3</string>
-    <string name="item4">4</string>
-    <string name="item5">5</string>
-    <string name="item6">6</string>
-    <string name="item7">7</string>
+    <string name="app_name">Lab2App</string>
+
+    <!-- Main labels -->
+    <string name="i_love_android">I love Android</string>
+    <string name="flag_desc">flag</string>
+    <string name="switch_label">Switch on/off</string>
+    <string name="button_press_me">Press Me</string>
+    <string name="checkbox_label">Check this out!</string>
+    <string name="edit_hint">I love Android</string>
+
+    <!-- Toast message -->
+    <string name="toast_message">Label has been updated.</string>
+
+    <!-- Snackbar messages -->
+    <string name="on">on</string>
+    <string name="off">off</string>
+    <string name="checkbox_message">The checkbox is now %1$s</string>
 </resources>

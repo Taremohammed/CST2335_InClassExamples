@@ -1,43 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:layout_width="match_parent"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    xmlns:android="http://schemas.android.com/apk/res/android">
+    android:padding="16dp">
 
-    <TextView
-        android:id="@+id/firstText"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:textSize="40dp"
-        android:text="@string/hello"/>
-
-    <EditText
-        android:id="@+id/firstEditText"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="@string/hint"/>
-
+    <!-- Button 1 -->
     <Button
-        android:id="@+id/myButton"
-        android:layout_height="wrap_content"
+        android:id="@+id/item1"
         android:layout_width="wrap_content"
-        android:text="hello" />
-
-    <CheckBox
-        android:id="@+id/checkb"
-        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/checkbox" />
+        android:text="@string/item1"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"/>
 
-    <Switch
-        android:layout_width="match_parent"
+    <!-- Button 2 -->
+    <Button
+        android:id="@+id/item2"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/switchItUp" />
-    <RadioButton
-        android:layout_width="match_parent"
+        android:text="@string/item2"
+        android:layout_below="@id/item1"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="12dp"/>
+
+    <!-- Button 3 -->
+    <Button
+        android:id="@+id/item3"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="@string/radio"  />
-
-
-
-</LinearLayout>
+        android:text="@string/item3"
+        android:layout_below="@id/item2"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="12dp"/>
+</RelativeLayout>

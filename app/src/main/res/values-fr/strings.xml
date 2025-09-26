@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Lab2App</string>
+
+    <!-- Main labels -->
+    <string name="i_love_android">J\'aime Android</string>
+    <string name="flag_desc">drapeau</string>
+    <string name="switch_label">Activer/désactiver</string>
+    <string name="button_press_me">Appuyez ici</string>
+    <string name="checkbox_label">Cochez ceci !</string>
+    <string name="edit_hint">J\\\'aime Android</string>
+
+    <!-- Toast message -->
+    <string name="toast_message">Le libellé a été mis à jour.</string>
+
+    <!-- Snackbar messages -->
+    <string name="on">activé</string>
+    <string name="off">désactivé</string>
+    <string name="checkbox_message">La case est maintenant %1$s</string>
+</resources>
+
